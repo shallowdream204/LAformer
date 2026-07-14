@@ -33,7 +33,7 @@ Training configurations are provided in [`options/Train`](options/Train):
 Clone the repository and enter the project directory:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/shallowdream204/LAformer.git
 cd LAformer
 ```
 
@@ -133,3 +133,7 @@ If this work is useful for your research, please cite:
   year      = {2026}
 }
 ```
+
+## 📄 License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
